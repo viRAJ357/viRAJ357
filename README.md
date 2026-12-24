@@ -9,6 +9,22 @@ Final-Year B.Tech CSE (AI/ML) Student | AI/ML Engineer @ Labmentrix | Generative
 IEEE Published Co-Author | MLOps | LLMs & RAG | Computer Vision | Turning Ideas into Code and Models
 </b></p>
 
+<!-- Professional profile expansion: animated introduction -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=3000&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=AI%2FML+Engineer+%7C+Data+Scientist;Generative+AI+%7C+Agentic+Systems;MLOps+%7C+Cloud+%7C+Data+Engineering;Computer+Vision+%7C+NLP+%7C+Research;SAP+Certified+Professional" alt="Animated professional roles" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-CSE%20%7C%202027-0F172A?style=for-the-badge" alt="B.Tech CSE 2027" />
+  <img src="https://img.shields.io/badge/CGPA-9.5%2F10-0891B2?style=for-the-badge" alt="CGPA 9.5 out of 10" />
+  <img src="https://img.shields.io/badge/SAP-7x%20Certified-0C78C2?style=for-the-badge&logo=sap&logoColor=white" alt="7 SAP certifications" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20MLOps-7C3AED?style=for-the-badge" alt="AI and MLOps" />
+</p>
+
+<p align="center"><a href="#engineering-highlights">Engineering</a> · <a href="#additional-experience">Experience</a> · <a href="#expanded-project-portfolio">Projects</a> · <a href="#technical-skill-matrix">Skill matrix</a> · <a href="#research-and-academic-profile">Research</a></p>
+
+
+
 <h3 align="center">🌐 Connect with me</h3>
 
 <p align="center">
@@ -196,3 +212,104 @@ Accepted for presentation (Manuscript ID: IRAI26-000031); to be indexed in IEEE 
 
 <p align="center"><i>Each problem I solve strengthens my foundation, and every day of practice fuels my curiosity to explore new concepts.
 I'm continuously learning, evolving, and looking forward to mastering even more challenging problems ahead! 🚀</i></p>
+
+
+---
+
+## Engineering Highlights
+
+| Academic Infrastructure | Applied ML | Computer Vision | Professional Development |
+| :---: | :---: | :---: | :---: |
+| **~5,500 students** | **271,000+ records** | **92% accuracy** | **95.2% Grade A** |
+| JupyterHub, NBGrader & WeBWorK | Flight price prediction pipeline | Brain MRI classification | ML & AI internship |
+
+- **Aerial classification:** approximately 94% precision in bird-versus-drone experiments.
+- **Customer analytics:** ANN-based CSAT prediction using 20+ support-interaction features.
+- **Time series:** reported 13% RMSE improvement in LSTM forecasting experiments.
+- **Model lifecycle:** data preparation → feature engineering → model training → evaluation → API deployment → monitoring.
+
+*All performance figures are resume-reported project evaluation results, not independent benchmarks.*
+
+## Additional Experience
+
+### Infrastructure & Automation — Labmentrix
+- Managed deployment of JupyterHub with NBGrader and WeBWorK supporting approximately 5,500 students.
+- Configured Apache, administered Linux servers, troubleshot server-side applications, and automated account provisioning and database maintenance using shell scripts.
+- Developed predictive models, conducted exploratory analysis, and evaluated regression, classification and clustering workflows.
+
+### Data Analytics — Internship Studios (Aug–Nov 2025)
+- Created Excel and Power BI dashboards, performed data cleaning, preprocessing, EDA and reporting across multi-domain datasets.
+
+### Python with Machine Learning Intern — Drishti Computer Education (Feb–Apr 2026)
+- Completed a two-month internship with **472/500 (94.4%), Grade A**, including 92/100 in practical and viva.
+- Covered Python, data structures, file handling, model development, preprocessing and evaluation.
+
+## Expanded Project Portfolio
+
+| Domain | Project / Work | Focus |
+|---|---|---|
+| Applied AI | DeepCSAT | ANN-based customer satisfaction prediction |
+| Business Analytics | Zomato Restaurant Profiling | EDA, sentiment analysis and clustering |
+| Geospatial AI | [Tourism Experience Modeling](https://github.com/viRAJ357/Tourism-Experience-) | Visitor experience and spatial analytics |
+| Healthcare ML | Heart Disease Prediction | LR, Random Forest, SVM, XGBoost, ROC-AUC |
+| Financial Analytics | [Tesla Stock Price Prediction](https://github.com/viRAJ357/TESLAPRICEPREDICTIONPROJECT) | Time-series prediction |
+| Data Analytics | PhonePe Transaction Insights | Transaction exploration and visualization |
+| Backend | Attendance Management | Flask, SQLite and authenticated workflows |
+| Fintech | PayGuard AI | Risk scoring, alerts and transaction monitoring |
+| Space Research | Kepler Exoplanet Transit Detection | Light-curve analysis and transit detection research |
+| Robotics | AERO | ROS 2 and Gazebo simulation learning |
+
+### Engineering Workflow
+
+```mermaid
+flowchart LR
+  A[Data ingestion] --> B[Data validation]
+  B --> C[Feature engineering]
+  C --> D[Training]
+  D --> E[Evaluation]
+  E --> F[API deployment]
+  F --> G[Monitoring]
+  G --> C
+```
+
+## Technical Skill Matrix
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,java,html,css,linux,bash,mysql,postgres,mongodb,git,github&amp;perline=12" alt="Programming, databases and development tools" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,flask,fastapi,django,docker,kubernetes,aws,gcp,grafana&amp;perline=12" alt="Machine learning, backend, cloud and MLOps tools" />
+</p>
+
+| Domain | Technologies & Methods |
+|---|---|
+| Programming | Python, SQL, JavaScript, Java, HTML, CSS, Shell scripting |
+| Machine Learning | Scikit-learn, XGBoost, regression, classification, clustering, feature engineering, model evaluation |
+| Deep Learning / CV | TensorFlow, PyTorch, CNN, LSTM, YOLOv8, OpenCV, MobileNetV2, EfficientNetB0 |
+| Generative AI / NLP | LLMs, LangChain, RAG, Hugging Face, ChromaDB, prompt engineering, CrewAI, n8n |
+| Data & BI | Pandas, NumPy, Matplotlib, Power BI, Tableau, Excel, data modeling, EDA |
+| MLOps & Cloud | MLflow, DVC, Docker, Kubernetes, CI/CD, Grafana, Prometheus, AWS, GCP |
+| Application Development | Flask, FastAPI, Django, REST APIs, Streamlit, Gradio, Firebase |
+| Infrastructure | Linux, Apache, JupyterHub, NBGrader, WeBWorK, Git, GitHub |
+| SAP Enterprise | S/4HANA Cloud, Analytics Cloud, Signavio, Fiori/UI5, BTP, Business Data Cloud, BW/4HANA |
+| Tools | Google Colab, Jupyter Notebook, VS Code, Eclipse ADT, SAP Business Application Studio, Figma |
+
+## Research and Academic Profile
+
+**Centurion University of Technology and Management, Bhubaneswar**  
+B.Tech in Computer Science and Engineering (AI/ML Specialization) · 2023–2027 · **CGPA: 9.5/10**
+
+- Research interests: foundation models, uncertainty-aware medical image segmentation, Agentic AI, transformer architectures, MLOps, geospatial AI and astronomical data analysis.
+- Research milestones reported in my academic profile: **3 conference presentations, 1 published journal article and 1 published patent** (publication and patent details available on request).
+- SAP learning: data warehousing with BW/4HANA and business analytics; enterprise skills across public/private S/4HANA Cloud, SAP Generative AI, Analytics Cloud, Signavio, Fiori and Business Data Cloud.
+- Open to collaboration in applied machine learning, software engineering, research and enterprise analytics.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikhil-kumar-406217323"><img src="https://img.shields.io/badge/Professional%20Profile-LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/nikhilkumar8085"><img src="https://img.shields.io/badge/Data%20Science-Kaggle-20BEFF?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="Kaggle" /></a>
+</p>
+
+## Contribution Activity
+
+[View my live GitHub contribution calendar and repository activity](https://github.com/viRAJ357).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:0EA5E9,100:7C3AED&amp;height=100&amp;section=footer&amp;animation=fadeIn" alt="Decorative profile footer" width="100%" />
