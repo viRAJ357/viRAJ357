@@ -345,6 +345,118 @@ B.Tech in Computer Science and Engineering (AI/ML Specialization) · 2023–2027
 
 [Explore my LinkedIn profile and featured work](https://www.linkedin.com/in/nikhil-kumar-406217323)
 
+## 🎓 Certifications, Courses & Digital Badges
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IBM-SkillsBuild-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillsBuild" />
+  <img src="https://img.shields.io/badge/Credly-11%20IBM%20Badge%20Records-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="11 IBM badge records" />
+  <img src="https://img.shields.io/badge/Anthropic-17%20Learning%20Courses-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="17 Anthropic courses" />
+  <img src="https://img.shields.io/badge/SAP-Learning-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Learning" />
+</p>
+
+### IBM SkillsBuild — Digital Badge Gallery
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/e7509df0-70cc-4641-ad00-112a7c2ee0a4/image.png" width="108" alt="Badge: Data Classification" /><br/><strong>Data Classification</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/82b908e1-fdcd-4785-9d32-97f11ccbcf08/image.png" width="108" alt="Badge: Artificial Intelligence Fundamentals" /><br/><strong>Artificial Intelligence Fundamentals</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://img.shields.io/badge/IBM-Quantum%20Enigmas-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="Badge: Quantum Enigmas" /><br/><strong>Quantum Enigmas</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/edaf0f19-2df0-4759-8871-7b1b44687f53/image.png" width="108" alt="Badge: Data Fundamentals*" /><br/><strong>Data Fundamentals*</strong></td>
+</tr>
+</table>
+
+### IBM — Technical Digital Credentials
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/b40db465-587f-45eb-a854-af8630a630e7/blob" width="108" alt="Badge: Python for Data Science" /><br/><strong>Python for Data Science</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/ef4b79d9-5b12-4d26-b4f2-a8fc22b0351b/blob" width="108" alt="Badge: Deep Learning Essentials" /><br/><strong>Deep Learning Essentials</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://img.shields.io/badge/IBM-Quantum%20Machine%20Learning-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="Badge: Quantum Machine Learning" /><br/><strong>Quantum Machine Learning</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://img.shields.io/badge/IBM-watsonx%3A%20Technical%20Essentials-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="Badge: watsonx: Technical Essentials" /><br/><strong>watsonx: Technical Essentials</strong></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/2a36b3c9-830b-4260-86b7-4a80d25cfb86/blob" width="108" alt="Badge: IBM watsonx.data Technical Essentials" /><br/><strong>IBM watsonx.data Technical Essentials</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/1d37e2c9-e63d-4e64-b758-071509f9469d/image.png" width="108" alt="Badge: IBM Spectrum Storage for AI and Big Data Fundamentals" /><br/><strong>IBM Spectrum Storage for AI and Big Data Fundamentals</strong></td>
+<td align="center" valign="top" width="25%"><img src="https://images.credly.com/images/b946b41e-cebf-42e2-a9a8-00ed52326e51/image.png" width="108" alt="Badge: IBM Z Operational Log and Data Analytics - Foundations*" /><br/><strong>IBM Z Operational Log and Data Analytics - Foundations*</strong></td>
+</tr>
+</table>
+
+
+*Official Credly issuer graphics where available; three credentials use text badges because their original graphics could not load. Eleven badge award records were identified; the two marked with an asterisk (Data Fundamentals and IBM Z Operational Log and Data Analytics - Foundations) were issued, but acceptance/public sharing status has not been confirmed.*
+
+### IBM Skills Network / Cognitive Class — Completed Learning
+
+- Python for Data Science
+- Mastering RAG: Build Smart, Data-Driven Applications
+- SQL and Relational Databases 101
+- Fundamentals of AI Agents
+- Data Analyst: Career Preparation
+
+### Anthropic Academy — Claude, Agentic AI & AI Fluency
+
+<details open>
+<summary><strong>17 completed learning courses</strong></summary>
+
+| Claude and developer tooling | AI Fluency and responsible use |
+| --- | --- |
+| Claude 101 | AI Fluency: Framework & Foundations |
+| Claude Platform 101 | AI Fluency: AI Capabilities & Limitations |
+| Introduction to Claude Cowork | AI Fluency for Builders (with CodePath) |
+| Claude Code 101 | AI Fluency for Students (with UCC, Ringling College, HEA) |
+| Claude Code in Action | AI Fluency for K-12 Educators (with Teach For America) |
+| Claude with Amazon Bedrock | AI Fluency for Small Businesses (with PayPal) |
+| Introduction to Model Context Protocol | AI Fluency for Nonprofits (with GivingTuesday) |
+| MCP: Advanced Topics | |
+| Introduction to Agent Skills | |
+| Introduction to Subagents | |
+
+</details>
+
+### SAP Learning — Enterprise AI, Analytics & Data Engineering
+
+- SAP Certified – Business Transformation Consultant
+- Designing Data Models and Transforming Data in SAP Analytics Cloud
+- Developing Regression Models with the Python Machine Learning Client for SAP HANA
+- Getting Started Building an On-Premise Data Warehouse using SAP BW/4HANA
+- Introducing the Open Data Ecosystem for SAP Business Data Cloud
+- Get Coding with Snap! – Building Up to AI Foundational (Record of Achievement)
+- Upgrading Your SAP BW Skills to SAP BW/4HANA
+- Developing AI Models with the Python Machine Learning Client for SAP HANA
+
+### Additional Professional Certificates & Courses
+
+| Provider | Credential or program |
+| --- | --- |
+| Oracle University | Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate |
+| Google / Coursera | Foundations: Data, Data, Everywhere |
+| KNIME / LinkedIn Learning | Data Science Professional Certificate (14h 41m) |
+| NVIDIA | AI for All: From Basics to GenAI Practice |
+| Semiconductor education program | Semiconductor Fabrication 101 |
+| Centurion University (SFS) | Business Plan Preparation — Certificate of Competency |
+| GTF | Trading in the Zone – Elementary course |
+
+### Applied Learning & Job Simulations
+
+| Provider | Program / experience |
+| --- | --- |
+| Tata / Forage | Data Analytics Job Simulation |
+| Deloitte / Forage | Data Analytics Job Simulation |
+| Cognifyz IT Solutions | Data Engineering Internship |
+| Infotact Solutions | Three-month Data Science & Machine Learning Internship |
+| YuvaIntern | Virtual Data Science Research Apprenticeship |
+| Drishti Computer Education | ML & AI internship; Grade A, 95.2% |
+
+**Currently learning:** Deep Learning for Computer Vision — CampusX (in progress, not listed as a completed credential).
+
+Course names are based on my available LinkedIn achievement posts and credential issuer records. Additional certificates may be listed on my LinkedIn profile. Course completions, digital badges, professional certifications and job simulations are distinct types of achievements.
+
+[View my LinkedIn learning and certification updates](https://www.linkedin.com/in/nikhil-kumar-406217323/recent-activity/all/)
+
+---
+
 ## Contribution Activity
 
 [View my live GitHub contribution calendar and repository activity](https://github.com/viRAJ357).
