@@ -395,6 +395,62 @@ B.Tech in Computer Science and Engineering (AI/ML Specialization) · 2023–2027
 - Fundamentals of AI Agents
 - Data Analyst: Career Preparation
 
+#### IBM Skills Network — Learning Path Certificate Portfolio
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IBM%20Skills%20Network-3%20Learning%20Path%20Certificates-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="3 IBM Skills Network learning path certificates" />
+  <img src="https://img.shields.io/badge/Curriculum-21%20Courses%20%26%20Guided%20Projects-087F8C?style=for-the-badge" alt="21 curriculum modules" />
+</p>
+
+Three learning path certificate notifications were received from Cognitive Class at my university account. Their issuer links identify the following programs. The modules below are the issuer's current published curriculum (3 courses and 18 guided projects); they are not 21 separately verified certificates, and individual module versions may have changed.
+
+| Learning path certificate | Published curriculum | Core technologies |
+|---|---:|---|
+| [Data Analyst: Career Preparation](https://cognitiveclass.ai/learn/data-analyst-career-preparation) | 3 courses + 5 guided projects | Python, SQL, pandas, scikit-learn, Tableau |
+| [Fundamentals of AI Agents](https://cognitiveclass.ai/learn/fundamentals-of-ai-agents) | 7 guided projects | LangChain, LangGraph, ReAct, Reflexion, tool calling |
+| [Mastering RAG: Build Smart, Data-Driven Application](https://cognitiveclass.ai/learn/mastering-rag-build-smart-data-driven-application) | 6 guided projects | IBM watsonx, Granite, LlamaIndex, LangChain, vector retrieval |
+
+<details open>
+<summary><strong>Data Analyst — 8 curriculum modules</strong></summary>
+
+- Data Analysis with Python
+- SQL and Relational Databases 101
+- Python for Data Science
+- Analyzing Spreadsheet Data with Python
+- Creating Charts and Dashboards using Tableau
+- Data Wrangling using Python
+- Exploratory Data Analysis with Python
+- Getting Started with Tableau Online
+
+</details>
+
+<details open>
+<summary><strong>Fundamentals of AI Agents — 7 guided projects</strong></summary>
+
+- Build and Execute Your Own Tools for LLMs
+- Make Your AI Agents Smarter with Reflection in LangGraph
+- How to Build — AI Math Assistant with LangChain Tool Calling
+- Reflexion Agent 101
+- Build a Simple ReAct Agent from Scratch
+- Build Reasoning and Acting AI Agents with ReAct
+- Build a Self-Reflective Deep Research Agent using LangGraph
+
+</details>
+
+<details open>
+<summary><strong>Mastering RAG — 6 guided projects</strong></summary>
+
+- Summarize private documents using RAG, LangChain, and LLMs
+- Build a grounded Q/A Agent with Granite, LangChain and RAG
+- RAG with Granite 3: Build a retrieval agent using LlamaIndex
+- Build a RAG System for Web Data with LangChain and Llama
+- Build an AI Icebreaker Bot with IBM Granite & LlamaIndex
+- AI-Powered YouTube Summarizer, Q&A Tool with RAG, LangChain
+
+</details>
+
+*Certificate issuance records from the university mailbox confirm the three learning paths. Links above open public program descriptions, not private certificate verification URLs.*
+
 ### Anthropic Academy — Claude, Agentic AI & AI Fluency
 
 <details open>
