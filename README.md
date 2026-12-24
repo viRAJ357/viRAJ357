@@ -308,6 +308,43 @@ B.Tech in Computer Science and Engineering (AI/ML Specialization) · 2023–2027
   <a href="https://www.kaggle.com/nikhilkumar8085"><img src="https://img.shields.io/badge/Data%20Science-Kaggle-20BEFF?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="Kaggle" /></a>
 </p>
 
+
+
+## LinkedIn Highlights & Continuous Learning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Enterprise%20AI-SAP%20BTP%20%26%20AI%20Core-0A6ED1?style=for-the-badge&amp;logo=sap&amp;logoColor=white" alt="SAP BTP and AI Core" />
+  <img src="https://img.shields.io/badge/Learning-NVIDIA%20AI-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="NVIDIA AI learning" />
+  <img src="https://img.shields.io/badge/Creative%20Engineering-Blender-F5792A?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender creative engineering" />
+</p>
+
+### Research Update
+- Presented **MedAdapt-SAM: Hybrid Prompt-Driven and Uncertainty-Aware Adaptation of Foundation Models for Brain Tumor Segmentation** at the IEEE International Conference on Responsible AI (IRAI 2026), Melbourne, Australia, as reported in my LinkedIn profile.
+- [Read my conference milestone post](https://www.linkedin.com/feed/update/urn:li:activity:7505160245141475328/).
+
+### Apprenticeships & Learning
+| Program / Achievement | Focus |
+|---|---|
+| **YuvaIntern — Virtual Data Science Research Apprenticeship** | Analytical thinking, research and data science practice |
+| [NVIDIA — AI for All: From Basics to GenAI Practice](https://www.linkedin.com/feed/update/urn:li:activity:7539791710093119489/) | AI fundamentals and practical GenAI applications |
+| [Semiconductor Fabrication 101](https://www.linkedin.com/feed/update/urn:li:activity:7540022024304422912/) | Semiconductor manufacturing fundamentals; sponsored by Purdue University, UT Austin and Intel |
+| **SAP Generative AI Developer** | SAP BTP, SAP AI Core, AI Launchpad, AI Hub, enterprise LLM integration, API integration and responsible AI |
+| **SAP S/4HANA Cloud Private Edition Projects** | SAP Activate methodology, implementation lifecycle, project governance, stakeholder, change and risk management |
+
+### Recent Builds & Demonstrations
+
+| Project / Exploration | Technical scope |
+|---|---|
+| [Autonomous Portfolio](https://huggingface.co/spaces/viraj-421/AUTONOMOUSPORTFOLIO) | Interactive AI portfolio and full-stack application showcase |
+| Real-time hand tracking and gesture interfaces | Computer vision, gesture recognition and interactive applications |
+| [MCP connector experimentation](https://www.linkedin.com/feed/update/urn:li:activity:7538593933321277440/) | Agentic tooling, MCP and browser workflow integration |
+| [Blender 3D racing environment](https://www.linkedin.com/feed/update/urn:li:activity:7539774020926205954/) | Car and track modeling, materials, lighting, camera composition and rendering |
+| [3D design and animation exploration](https://www.linkedin.com/feed/update/urn:li:activity:7539774588960792577/) | Scene creation, texturing, camera animation and visual effects |
+
+**Current interests:** Open-source software · Enterprise AI · Data Science · MLOps · Computer Vision · Robotics · Creative 3D Visualization.
+
+[Explore my LinkedIn profile and featured work](https://www.linkedin.com/in/nikhil-kumar-406217323)
+
 ## Contribution Activity
 
 [View my live GitHub contribution calendar and repository activity](https://github.com/viRAJ357).
