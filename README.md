@@ -1,3 +1,5 @@
+[ORCID researcher profile — Nikhil Kumar](https://orcid.org/0009-0005-1095-6756)
+
 [Nikhil Kumar — Official professional profile and photo](https://nikhil-kumar-portfolio-nine.vercel.app/nikhil-kumar.html) · [Engineering portfolio](https://nikhil-kumar-portfolio-nine.vercel.app/)
 
 <p align="center">
