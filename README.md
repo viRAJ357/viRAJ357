@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/142913023?v=4" alt="Nikhil Kumar — AI/ML Engineer, Centurion University" width="180" height="180" />
+</p>
+<p align="center"><a href="https://www.linkedin.com/in/nikhil-kumar-406217323/">Nikhil Kumar on LinkedIn</a> · <a href="https://huggingface.co/spaces/viraj-421/AUTONOMOUSPORTFOLIO">Nikhil Kumar Portfolio</a></p>
+
 <img src="background.jpeg" style="width:100%; height:250px; object-fit:cover;" />
 
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30"> I'm <b>Nikhil Kumar Singh (AI/ML Engineer)</b></h1>
