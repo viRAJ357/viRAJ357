@@ -1,3 +1,5 @@
+[Nikhil Kumar — Official professional profile and photo](https://nikhil-kumar-portfolio-nine.vercel.app/nikhil-kumar.html) · [Engineering portfolio](https://nikhil-kumar-portfolio-nine.vercel.app/)
+
 <p align="center">
   <img src="https://avatars.githubusercontent.com/u/142913023?v=4" alt="Nikhil Kumar — AI/ML Engineer, Centurion University" width="180" height="180" />
 </p>
